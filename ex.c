@@ -12,7 +12,7 @@ int main(){
     a.age=18;
     printf("%d\n",a.age);
     a.marks=90;
-    printf("%.2f\n",a.marks);
+    printf("%.12f\n",a.marks);
     return 0;
 }
 
